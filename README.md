@@ -6,6 +6,10 @@ financials; it extracts the numbers, runs them through an underwriting model you
 can edit, and writes the investment committee memo — strengths, red flags and
 due-diligence questions.
 
+![Meridian deal pipeline with the seeded demo deals](docs/deals.png)
+
+*The deal pipeline with the demo deals from `npm run seed`.*
+
 It is built specifically for **Dubai and the wider UAE**, where the standard
 US-derived underwriting model is wrong in ways that cost money: there is no
 annual property tax, service charge is the landlord's largest recurring cost,
